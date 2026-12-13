@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usr_c78cb98239c3",
+    "name": "Udit",
+    "email": "sfcsuditgupta28@gmail.com",
+    "passwordHash": "2eff324efe80b165682e0a980a272f08:36efbca0b02f578a7924b92f070d5d902928836de00cd889f31717c2b5952f1a6a359e2a572934b545f79c1032fd2be6f43600e8737a4de97af52b3f5a885f66",
+    "role": "Electronics Student",
+    "organization": "",
+    "bio": "",
+    "emailVerified": true,
+    "twoFactorEnabled": false,
+    "createdAt": "2026-12-13T07:44:02.204Z"
+  },
+  {
+    "id": "usr_24f42e2d5c1e",
+    "name": "Mudit",
+    "email": "muditgupta2518@gmail.com",
+    "passwordHash": "e797b1996195d691217aa960f32877bb:cdc405bb9533c56782aa6ada9412c7cd7862f93a7a3c1b833aea9a0c20e3944d12b2678bbb46d0cf172d7f21117cf759b3fcb12a776b316438313fc78413c637",
+    "role": "Electronics Student",
+    "organization": "",
+    "bio": "",
+    "emailVerified": true,
+    "twoFactorEnabled": false,
+    "createdAt": "2026-12-13T07:41:34.634Z"
+  }
+]
